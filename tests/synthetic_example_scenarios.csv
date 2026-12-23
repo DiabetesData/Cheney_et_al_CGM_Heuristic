@@ -1,0 +1,29 @@
+scenario,reported_time,input_rows,net_carbohydrate_g,response_start,nutrients_status,times_only_status
+simultaneous items; clear match,2001-01-01 07:30,1;2,46,2001-01-01 07:40,TP,TP
+clear match,2001-01-01 12:30,3,52,2001-01-01 12:35,TP,TP
+clear match,2001-01-01 18:30,4,60,2001-01-01 18:40,TP,TP
+20-minute baseline gap,2001-01-02 07:15,5,44,2001-01-02 07:20,TP,TP
+eligible below 30 g,2001-01-02 12:00,6,24,2001-01-02 12:10,TP,TP
+unreported meal-sized rise,,,,2001-01-02 15:30,FP,FP
+eligible above 90 g,2001-01-02 19:00,7,100,2001-01-02 19:05,TP,TP
+clear match,2001-01-03 07:45,8,48,2001-01-03 07:50,TP,TP
+35-minute reporting offset,2001-01-03 12:15,9,50,2001-01-03 12:50,TP,TP
+unreported gradual rise,,,,2001-01-03 16:00,none,none
+reported meal without rise,2001-01-03 18:45,10,45,,FN,FN
+clear match,2001-01-04 08:00,11,46,2001-01-04 08:05,TP,TP
+below 15 g net carbohydrate,2001-01-04 11:00,12,13,2001-01-04 11:00,excluded,FN
+missing readings around +120 minutes,2001-01-04 13:00,13,55,2001-01-04 13:05,TP,TP
+no half-recovery within 240 minutes,2001-01-04 19:15,14,65,2001-01-04 19:20,TP,TP
+reported at response start,2001-01-05 07:00,15,50,2001-01-05 07:00,TP,TP
+two small items clustered before 15 g filter,2001-01-05 10:00,16;17,22,2001-01-05 10:05,TP,TP
+half-recovery without baseline return,2001-01-05 13:30,18,58,2001-01-05 13:35,TP,TP
+clear match,2001-01-05 19:30,19,55,2001-01-05 19:35,TP,TP
+clear match,2001-01-06 08:00,20,44,2001-01-06 08:10,TP,TP
+clear match,2001-01-06 12:45,21,52,2001-01-06 12:50,TP,TP
+unreported minor rise,,,,2001-01-06 16:00,none,none
+clear match,2001-01-06 19:00,22,62,2001-01-06 19:05,TP,TP
+clear match,2001-01-07 08:30,23,46,2001-01-07 08:35,TP,TP
+clear match,2001-01-07 13:00,24,54,2001-01-07 13:10,TP,TP
+clear match,2001-01-07 18:00,25,60,2001-01-07 18:05,TP,TP
+truncated follow-up at record end,2001-01-07 22:30,26,40,2001-01-07 22:35,TP,TP
+reported after CGM record,2001-01-08 07:30,27,50,,excluded,excluded

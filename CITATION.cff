@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite the software using this metadata."
+type: software
+title: "CGM Heuristic for Meal Detection and Response Analysis"
+version: "1.0.0"
+authors:
+  - family-names: Cheney
+    given-names: Michael C.
+license: MIT
